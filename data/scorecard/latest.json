@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T03:31:15+05:30",
+ "generated_at": "2026-12-16T03:40:06+05:30",
  "meta": {
   "min_trades_low": 30,
   "min_trades_moderate": 100,
@@ -20,7 +20,9 @@
     "skipped_rows": 0
    }
   },
-  "notes": [],
+  "notes": [
+   "idea file 2026-12-16.notified.json has no ideas list."
+  ],
   "regimes": [
    "bull",
    "bear",
@@ -49,7 +51,7 @@
  "totals": {
   "combined": {
    "ideas_proposed": 3,
-   "ideas_confirmed": 0,
+   "ideas_confirmed": 2,
    "trades_executed": 0,
    "closed": 0,
    "open": 0,
@@ -99,7 +101,7 @@
   },
   "normal": {
    "ideas_proposed": 3,
-   "ideas_confirmed": 0,
+   "ideas_confirmed": 2,
    "trades_executed": 0,
    "closed": 0,
    "open": 0,
@@ -127,7 +129,7 @@
   "all": {
    "combined": {
     "ideas_proposed": 3,
-    "ideas_confirmed": 0,
+    "ideas_confirmed": 2,
     "trades_executed": 0,
     "closed": 0,
     "open": 0,
@@ -177,7 +179,7 @@
    },
    "normal": {
     "ideas_proposed": 3,
-    "ideas_confirmed": 0,
+    "ideas_confirmed": 2,
     "trades_executed": 0,
     "closed": 0,
     "open": 0,
@@ -204,7 +206,7 @@
   "bull": {
    "combined": {
     "ideas_proposed": 3,
-    "ideas_confirmed": 0,
+    "ideas_confirmed": 2,
     "trades_executed": 0,
     "closed": 0,
     "open": 0,
@@ -254,7 +256,7 @@
    },
    "normal": {
     "ideas_proposed": 3,
-    "ideas_confirmed": 0,
+    "ideas_confirmed": 2,
     "trades_executed": 0,
     "closed": 0,
     "open": 0,
@@ -514,7 +516,7 @@
   "book": {
    "combined": {
     "ideas_proposed": 3,
-    "ideas_confirmed": 0,
+    "ideas_confirmed": 2,
     "trades_executed": 0,
     "closed": 0,
     "open": 0,
@@ -564,7 +566,7 @@
    },
    "normal": {
     "ideas_proposed": 3,
-    "ideas_confirmed": 0,
+    "ideas_confirmed": 2,
     "trades_executed": 0,
     "closed": 0,
     "open": 0,
@@ -591,7 +593,7 @@
     "all": {
      "combined": {
       "ideas_proposed": 3,
-      "ideas_confirmed": 0,
+      "ideas_confirmed": 2,
       "trades_executed": 0,
       "closed": 0,
       "open": 0,
@@ -641,7 +643,7 @@
      },
      "normal": {
       "ideas_proposed": 3,
-      "ideas_confirmed": 0,
+      "ideas_confirmed": 2,
       "trades_executed": 0,
       "closed": 0,
       "open": 0,
@@ -668,7 +670,7 @@
     "bull": {
      "combined": {
       "ideas_proposed": 3,
-      "ideas_confirmed": 0,
+      "ideas_confirmed": 2,
       "trades_executed": 0,
       "closed": 0,
       "open": 0,
@@ -718,7 +720,7 @@
      },
      "normal": {
       "ideas_proposed": 3,
-      "ideas_confirmed": 0,
+      "ideas_confirmed": 2,
       "trades_executed": 0,
       "closed": 0,
       "open": 0,
@@ -1030,7 +1032,7 @@
   "research": {
    "combined": {
     "ideas_proposed": 20,
-    "ideas_confirmed": 0,
+    "ideas_confirmed": 5,
     "trades_executed": 0,
     "closed": 0,
     "open": 0,
@@ -1056,7 +1058,7 @@
    },
    "intraday": {
     "ideas_proposed": 20,
-    "ideas_confirmed": 0,
+    "ideas_confirmed": 5,
     "trades_executed": 0,
     "closed": 0,
     "open": 0,
@@ -1110,7 +1112,7 @@
     "all": {
      "combined": {
       "ideas_proposed": 20,
-      "ideas_confirmed": 0,
+      "ideas_confirmed": 5,
       "trades_executed": 0,
       "closed": 0,
       "open": 0,
@@ -1136,7 +1138,7 @@
      },
      "intraday": {
       "ideas_proposed": 20,
-      "ideas_confirmed": 0,
+      "ideas_confirmed": 5,
       "trades_executed": 0,
       "closed": 0,
       "open": 0,
@@ -1190,7 +1192,7 @@
     "bull": {
      "combined": {
       "ideas_proposed": 20,
-      "ideas_confirmed": 0,
+      "ideas_confirmed": 5,
       "trades_executed": 0,
       "closed": 0,
       "open": 0,
@@ -1216,7 +1218,7 @@
      },
      "intraday": {
       "ideas_proposed": 20,
-      "ideas_confirmed": 0,
+      "ideas_confirmed": 5,
       "trades_executed": 0,
       "closed": 0,
       "open": 0,
@@ -2240,7 +2242,7 @@
    ],
    "combined": {
     "ideas_proposed": 3,
-    "ideas_confirmed": 0,
+    "ideas_confirmed": 2,
     "trades_executed": 0,
     "closed": 0,
     "open": 0,
@@ -2290,7 +2292,7 @@
    },
    "normal": {
     "ideas_proposed": 3,
-    "ideas_confirmed": 0,
+    "ideas_confirmed": 2,
     "trades_executed": 0,
     "closed": 0,
     "open": 0,
@@ -2317,7 +2319,7 @@
     "all": {
      "combined": {
       "ideas_proposed": 3,
-      "ideas_confirmed": 0,
+      "ideas_confirmed": 2,
       "trades_executed": 0,
       "closed": 0,
       "open": 0,
@@ -2367,7 +2369,7 @@
      },
      "normal": {
       "ideas_proposed": 3,
-      "ideas_confirmed": 0,
+      "ideas_confirmed": 2,
       "trades_executed": 0,
       "closed": 0,
       "open": 0,
@@ -2394,7 +2396,7 @@
     "bull": {
      "combined": {
       "ideas_proposed": 3,
-      "ideas_confirmed": 0,
+      "ideas_confirmed": 2,
       "trades_executed": 0,
       "closed": 0,
       "open": 0,
@@ -2444,7 +2446,7 @@
      },
      "normal": {
       "ideas_proposed": 3,
-      "ideas_confirmed": 0,
+      "ideas_confirmed": 2,
       "trades_executed": 0,
       "closed": 0,
       "open": 0,
@@ -2704,7 +2706,7 @@
     "research": {
      "combined": {
       "ideas_proposed": 7,
-      "ideas_confirmed": 0,
+      "ideas_confirmed": 2,
       "trades_executed": 0,
       "closed": 0,
       "open": 0,
@@ -2730,7 +2732,7 @@
      },
      "intraday": {
       "ideas_proposed": 7,
-      "ideas_confirmed": 0,
+      "ideas_confirmed": 2,
       "trades_executed": 0,
       "closed": 0,
       "open": 0,
@@ -2784,7 +2786,7 @@
       "all": {
        "combined": {
         "ideas_proposed": 7,
-        "ideas_confirmed": 0,
+        "ideas_confirmed": 2,
         "trades_executed": 0,
         "closed": 0,
         "open": 0,
@@ -2810,7 +2812,7 @@
        },
        "intraday": {
         "ideas_proposed": 7,
-        "ideas_confirmed": 0,
+        "ideas_confirmed": 2,
         "trades_executed": 0,
         "closed": 0,
         "open": 0,
@@ -2864,7 +2866,7 @@
       "bull": {
        "combined": {
         "ideas_proposed": 7,
-        "ideas_confirmed": 0,
+        "ideas_confirmed": 2,
         "trades_executed": 0,
         "closed": 0,
         "open": 0,
@@ -2890,7 +2892,7 @@
        },
        "intraday": {
         "ideas_proposed": 7,
-        "ideas_confirmed": 0,
+        "ideas_confirmed": 2,
         "trades_executed": 0,
         "closed": 0,
         "open": 0,
@@ -4177,7 +4179,7 @@
     "research": {
      "combined": {
       "ideas_proposed": 11,
-      "ideas_confirmed": 0,
+      "ideas_confirmed": 3,
       "trades_executed": 0,
       "closed": 0,
       "open": 0,
@@ -4203,7 +4205,7 @@
      },
      "intraday": {
       "ideas_proposed": 11,
-      "ideas_confirmed": 0,
+      "ideas_confirmed": 3,
       "trades_executed": 0,
       "closed": 0,
       "open": 0,
@@ -4257,7 +4259,7 @@
       "all": {
        "combined": {
         "ideas_proposed": 11,
-        "ideas_confirmed": 0,
+        "ideas_confirmed": 3,
         "trades_executed": 0,
         "closed": 0,
         "open": 0,
@@ -4283,7 +4285,7 @@
        },
        "intraday": {
         "ideas_proposed": 11,
-        "ideas_confirmed": 0,
+        "ideas_confirmed": 3,
         "trades_executed": 0,
         "closed": 0,
         "open": 0,
@@ -4337,7 +4339,7 @@
       "bull": {
        "combined": {
         "ideas_proposed": 11,
-        "ideas_confirmed": 0,
+        "ideas_confirmed": 3,
         "trades_executed": 0,
         "closed": 0,
         "open": 0,
@@ -4363,7 +4365,7 @@
        },
        "intraday": {
         "ideas_proposed": 11,
-        "ideas_confirmed": 0,
+        "ideas_confirmed": 3,
         "trades_executed": 0,
         "closed": 0,
         "open": 0,
@@ -5186,7 +5188,7 @@
    ],
    "combined": {
     "ideas_proposed": 3,
-    "ideas_confirmed": 0,
+    "ideas_confirmed": 2,
     "trades_executed": 0,
     "closed": 0,
     "open": 0,
@@ -5236,7 +5238,7 @@
    },
    "normal": {
     "ideas_proposed": 3,
-    "ideas_confirmed": 0,
+    "ideas_confirmed": 2,
     "trades_executed": 0,
     "closed": 0,
     "open": 0,
@@ -5263,7 +5265,7 @@
     "all": {
      "combined": {
       "ideas_proposed": 3,
-      "ideas_confirmed": 0,
+      "ideas_confirmed": 2,
       "trades_executed": 0,
       "closed": 0,
       "open": 0,
@@ -5313,7 +5315,7 @@
      },
      "normal": {
       "ideas_proposed": 3,
-      "ideas_confirmed": 0,
+      "ideas_confirmed": 2,
       "trades_executed": 0,
       "closed": 0,
       "open": 0,
@@ -5340,7 +5342,7 @@
     "bull": {
      "combined": {
       "ideas_proposed": 3,
-      "ideas_confirmed": 0,
+      "ideas_confirmed": 2,
       "trades_executed": 0,
       "closed": 0,
       "open": 0,
@@ -5390,7 +5392,7 @@
      },
      "normal": {
       "ideas_proposed": 3,
-      "ideas_confirmed": 0,
+      "ideas_confirmed": 2,
       "trades_executed": 0,
       "closed": 0,
       "open": 0,
@@ -5650,7 +5652,7 @@
     "research": {
      "combined": {
       "ideas_proposed": 8,
-      "ideas_confirmed": 0,
+      "ideas_confirmed": 2,
       "trades_executed": 0,
       "closed": 0,
       "open": 0,
@@ -5676,7 +5678,7 @@
      },
      "intraday": {
       "ideas_proposed": 8,
-      "ideas_confirmed": 0,
+      "ideas_confirmed": 2,
       "trades_executed": 0,
       "closed": 0,
       "open": 0,
@@ -5730,7 +5732,7 @@
       "all": {
        "combined": {
         "ideas_proposed": 8,
-        "ideas_confirmed": 0,
+        "ideas_confirmed": 2,
         "trades_executed": 0,
         "closed": 0,
         "open": 0,
@@ -5756,7 +5758,7 @@
        },
        "intraday": {
         "ideas_proposed": 8,
-        "ideas_confirmed": 0,
+        "ideas_confirmed": 2,
         "trades_executed": 0,
         "closed": 0,
         "open": 0,
@@ -5810,7 +5812,7 @@
       "bull": {
        "combined": {
         "ideas_proposed": 8,
-        "ideas_confirmed": 0,
+        "ideas_confirmed": 2,
         "trades_executed": 0,
         "closed": 0,
         "open": 0,
@@ -5836,7 +5838,7 @@
        },
        "intraday": {
         "ideas_proposed": 8,
-        "ideas_confirmed": 0,
+        "ideas_confirmed": 2,
         "trades_executed": 0,
         "closed": 0,
         "open": 0,
@@ -20386,7 +20388,7 @@
     "research": {
      "combined": {
       "ideas_proposed": 1,
-      "ideas_confirmed": 0,
+      "ideas_confirmed": 1,
       "trades_executed": 0,
       "closed": 0,
       "open": 0,
@@ -20412,7 +20414,7 @@
      },
      "intraday": {
       "ideas_proposed": 1,
-      "ideas_confirmed": 0,
+      "ideas_confirmed": 1,
       "trades_executed": 0,
       "closed": 0,
       "open": 0,
@@ -20466,7 +20468,7 @@
       "all": {
        "combined": {
         "ideas_proposed": 1,
-        "ideas_confirmed": 0,
+        "ideas_confirmed": 1,
         "trades_executed": 0,
         "closed": 0,
         "open": 0,
@@ -20492,7 +20494,7 @@
        },
        "intraday": {
         "ideas_proposed": 1,
-        "ideas_confirmed": 0,
+        "ideas_confirmed": 1,
         "trades_executed": 0,
         "closed": 0,
         "open": 0,
@@ -20546,7 +20548,7 @@
       "bull": {
        "combined": {
         "ideas_proposed": 1,
-        "ideas_confirmed": 0,
+        "ideas_confirmed": 1,
         "trades_executed": 0,
         "closed": 0,
         "open": 0,
@@ -20572,7 +20574,7 @@
        },
        "intraday": {
         "ideas_proposed": 1,
-        "ideas_confirmed": 0,
+        "ideas_confirmed": 1,
         "trades_executed": 0,
         "closed": 0,
         "open": 0,
@@ -21859,7 +21861,7 @@
     "research": {
      "combined": {
       "ideas_proposed": 7,
-      "ideas_confirmed": 0,
+      "ideas_confirmed": 1,
       "trades_executed": 0,
       "closed": 0,
       "open": 0,
@@ -21885,7 +21887,7 @@
      },
      "intraday": {
       "ideas_proposed": 7,
-      "ideas_confirmed": 0,
+      "ideas_confirmed": 1,
       "trades_executed": 0,
       "closed": 0,
       "open": 0,
@@ -21939,7 +21941,7 @@
       "all": {
        "combined": {
         "ideas_proposed": 7,
-        "ideas_confirmed": 0,
+        "ideas_confirmed": 1,
         "trades_executed": 0,
         "closed": 0,
         "open": 0,
@@ -21965,7 +21967,7 @@
        },
        "intraday": {
         "ideas_proposed": 7,
-        "ideas_confirmed": 0,
+        "ideas_confirmed": 1,
         "trades_executed": 0,
         "closed": 0,
         "open": 0,
@@ -22019,7 +22021,7 @@
       "bull": {
        "combined": {
         "ideas_proposed": 7,
-        "ideas_confirmed": 0,
+        "ideas_confirmed": 1,
         "trades_executed": 0,
         "closed": 0,
         "open": 0,
@@ -22045,7 +22047,7 @@
        },
        "intraday": {
         "ideas_proposed": 7,
-        "ideas_confirmed": 0,
+        "ideas_confirmed": 1,
         "trades_executed": 0,
         "closed": 0,
         "open": 0,
@@ -23332,7 +23334,7 @@
     "research": {
      "combined": {
       "ideas_proposed": 7,
-      "ideas_confirmed": 0,
+      "ideas_confirmed": 2,
       "trades_executed": 0,
       "closed": 0,
       "open": 0,
@@ -23358,7 +23360,7 @@
      },
      "intraday": {
       "ideas_proposed": 7,
-      "ideas_confirmed": 0,
+      "ideas_confirmed": 2,
       "trades_executed": 0,
       "closed": 0,
       "open": 0,
@@ -23412,7 +23414,7 @@
       "all": {
        "combined": {
         "ideas_proposed": 7,
-        "ideas_confirmed": 0,
+        "ideas_confirmed": 2,
         "trades_executed": 0,
         "closed": 0,
         "open": 0,
@@ -23438,7 +23440,7 @@
        },
        "intraday": {
         "ideas_proposed": 7,
-        "ideas_confirmed": 0,
+        "ideas_confirmed": 2,
         "trades_executed": 0,
         "closed": 0,
         "open": 0,
@@ -23492,7 +23494,7 @@
       "bull": {
        "combined": {
         "ideas_proposed": 7,
-        "ideas_confirmed": 0,
+        "ideas_confirmed": 2,
         "trades_executed": 0,
         "closed": 0,
         "open": 0,
@@ -23518,7 +23520,7 @@
        },
        "intraday": {
         "ideas_proposed": 7,
-        "ideas_confirmed": 0,
+        "ideas_confirmed": 2,
         "trades_executed": 0,
         "closed": 0,
         "open": 0,
@@ -24806,7 +24808,7 @@
     "research": {
      "combined": {
       "ideas_proposed": 1,
-      "ideas_confirmed": 0,
+      "ideas_confirmed": 1,
       "trades_executed": 0,
       "closed": 0,
       "open": 0,
@@ -24832,7 +24834,7 @@
      },
      "intraday": {
       "ideas_proposed": 1,
-      "ideas_confirmed": 0,
+      "ideas_confirmed": 1,
       "trades_executed": 0,
       "closed": 0,
       "open": 0,
@@ -24886,7 +24888,7 @@
       "all": {
        "combined": {
         "ideas_proposed": 1,
-        "ideas_confirmed": 0,
+        "ideas_confirmed": 1,
         "trades_executed": 0,
         "closed": 0,
         "open": 0,
@@ -24912,7 +24914,7 @@
        },
        "intraday": {
         "ideas_proposed": 1,
-        "ideas_confirmed": 0,
+        "ideas_confirmed": 1,
         "trades_executed": 0,
         "closed": 0,
         "open": 0,
@@ -24966,7 +24968,7 @@
       "bull": {
        "combined": {
         "ideas_proposed": 1,
-        "ideas_confirmed": 0,
+        "ideas_confirmed": 1,
         "trades_executed": 0,
         "closed": 0,
         "open": 0,
@@ -24992,7 +24994,7 @@
        },
        "intraday": {
         "ideas_proposed": 1,
-        "ideas_confirmed": 0,
+        "ideas_confirmed": 1,
         "trades_executed": 0,
         "closed": 0,
         "open": 0,
@@ -26280,7 +26282,7 @@
     "research": {
      "combined": {
       "ideas_proposed": 5,
-      "ideas_confirmed": 0,
+      "ideas_confirmed": 1,
       "trades_executed": 0,
       "closed": 0,
       "open": 0,
@@ -26306,7 +26308,7 @@
      },
      "intraday": {
       "ideas_proposed": 5,
-      "ideas_confirmed": 0,
+      "ideas_confirmed": 1,
       "trades_executed": 0,
       "closed": 0,
       "open": 0,
@@ -26360,7 +26362,7 @@
       "all": {
        "combined": {
         "ideas_proposed": 5,
-        "ideas_confirmed": 0,
+        "ideas_confirmed": 1,
         "trades_executed": 0,
         "closed": 0,
         "open": 0,
@@ -26386,7 +26388,7 @@
        },
        "intraday": {
         "ideas_proposed": 5,
-        "ideas_confirmed": 0,
+        "ideas_confirmed": 1,
         "trades_executed": 0,
         "closed": 0,
         "open": 0,
@@ -26440,7 +26442,7 @@
       "bull": {
        "combined": {
         "ideas_proposed": 5,
-        "ideas_confirmed": 0,
+        "ideas_confirmed": 1,
         "trades_executed": 0,
         "closed": 0,
         "open": 0,
@@ -26466,7 +26468,7 @@
        },
        "intraday": {
         "ideas_proposed": 5,
-        "ideas_confirmed": 0,
+        "ideas_confirmed": 1,
         "trades_executed": 0,
         "closed": 0,
         "open": 0,
@@ -36128,7 +36130,7 @@
    ],
    "combined": {
     "ideas_proposed": 3,
-    "ideas_confirmed": 0,
+    "ideas_confirmed": 2,
     "trades_executed": 0,
     "closed": 0,
     "open": 0,
@@ -36178,7 +36180,7 @@
    },
    "normal": {
     "ideas_proposed": 3,
-    "ideas_confirmed": 0,
+    "ideas_confirmed": 2,
     "trades_executed": 0,
     "closed": 0,
     "open": 0,
@@ -36205,7 +36207,7 @@
     "all": {
      "combined": {
       "ideas_proposed": 3,
-      "ideas_confirmed": 0,
+      "ideas_confirmed": 2,
       "trades_executed": 0,
       "closed": 0,
       "open": 0,
@@ -36255,7 +36257,7 @@
      },
      "normal": {
       "ideas_proposed": 3,
-      "ideas_confirmed": 0,
+      "ideas_confirmed": 2,
       "trades_executed": 0,
       "closed": 0,
       "open": 0,
@@ -36282,7 +36284,7 @@
     "bull": {
      "combined": {
       "ideas_proposed": 3,
-      "ideas_confirmed": 0,
+      "ideas_confirmed": 2,
       "trades_executed": 0,
       "closed": 0,
       "open": 0,
@@ -36332,7 +36334,7 @@
      },
      "normal": {
       "ideas_proposed": 3,
-      "ideas_confirmed": 0,
+      "ideas_confirmed": 2,
       "trades_executed": 0,
       "closed": 0,
       "open": 0,
@@ -37601,7 +37603,7 @@
    ],
    "combined": {
     "ideas_proposed": 3,
-    "ideas_confirmed": 0,
+    "ideas_confirmed": 2,
     "trades_executed": 0,
     "closed": 0,
     "open": 0,
@@ -37651,7 +37653,7 @@
    },
    "normal": {
     "ideas_proposed": 3,
-    "ideas_confirmed": 0,
+    "ideas_confirmed": 2,
     "trades_executed": 0,
     "closed": 0,
     "open": 0,
@@ -37678,7 +37680,7 @@
     "all": {
      "combined": {
       "ideas_proposed": 3,
-      "ideas_confirmed": 0,
+      "ideas_confirmed": 2,
       "trades_executed": 0,
       "closed": 0,
       "open": 0,
@@ -37728,7 +37730,7 @@
      },
      "normal": {
       "ideas_proposed": 3,
-      "ideas_confirmed": 0,
+      "ideas_confirmed": 2,
       "trades_executed": 0,
       "closed": 0,
       "open": 0,
@@ -37755,7 +37757,7 @@
     "bull": {
      "combined": {
       "ideas_proposed": 3,
-      "ideas_confirmed": 0,
+      "ideas_confirmed": 2,
       "trades_executed": 0,
       "closed": 0,
       "open": 0,
@@ -37805,7 +37807,7 @@
      },
      "normal": {
       "ideas_proposed": 3,
-      "ideas_confirmed": 0,
+      "ideas_confirmed": 2,
       "trades_executed": 0,
       "closed": 0,
       "open": 0,
@@ -39074,7 +39076,7 @@
    ],
    "combined": {
     "ideas_proposed": 2,
-    "ideas_confirmed": 0,
+    "ideas_confirmed": 1,
     "trades_executed": 0,
     "closed": 0,
     "open": 0,
@@ -39124,7 +39126,7 @@
    },
    "normal": {
     "ideas_proposed": 2,
-    "ideas_confirmed": 0,
+    "ideas_confirmed": 1,
     "trades_executed": 0,
     "closed": 0,
     "open": 0,
@@ -39151,7 +39153,7 @@
     "all": {
      "combined": {
       "ideas_proposed": 2,
-      "ideas_confirmed": 0,
+      "ideas_confirmed": 1,
       "trades_executed": 0,
       "closed": 0,
       "open": 0,
@@ -39201,7 +39203,7 @@
      },
      "normal": {
       "ideas_proposed": 2,
-      "ideas_confirmed": 0,
+      "ideas_confirmed": 1,
       "trades_executed": 0,
       "closed": 0,
       "open": 0,
@@ -39228,7 +39230,7 @@
     "bull": {
      "combined": {
       "ideas_proposed": 2,
-      "ideas_confirmed": 0,
+      "ideas_confirmed": 1,
       "trades_executed": 0,
       "closed": 0,
       "open": 0,
@@ -39278,7 +39280,7 @@
      },
      "normal": {
       "ideas_proposed": 2,
-      "ideas_confirmed": 0,
+      "ideas_confirmed": 1,
       "trades_executed": 0,
       "closed": 0,
       "open": 0,
@@ -43494,7 +43496,7 @@
    ],
    "combined": {
     "ideas_proposed": 1,
-    "ideas_confirmed": 0,
+    "ideas_confirmed": 1,
     "trades_executed": 0,
     "closed": 0,
     "open": 0,
@@ -43544,7 +43546,7 @@
    },
    "normal": {
     "ideas_proposed": 1,
-    "ideas_confirmed": 0,
+    "ideas_confirmed": 1,
     "trades_executed": 0,
     "closed": 0,
     "open": 0,
@@ -43571,7 +43573,7 @@
     "all": {
      "combined": {
       "ideas_proposed": 1,
-      "ideas_confirmed": 0,
+      "ideas_confirmed": 1,
       "trades_executed": 0,
       "closed": 0,
       "open": 0,
@@ -43621,7 +43623,7 @@
      },
      "normal": {
       "ideas_proposed": 1,
-      "ideas_confirmed": 0,
+      "ideas_confirmed": 1,
       "trades_executed": 0,
       "closed": 0,
       "open": 0,
@@ -43648,7 +43650,7 @@
     "bull": {
      "combined": {
       "ideas_proposed": 1,
-      "ideas_confirmed": 0,
+      "ideas_confirmed": 1,
       "trades_executed": 0,
       "closed": 0,
       "open": 0,
@@ -43698,7 +43700,7 @@
      },
      "normal": {
       "ideas_proposed": 1,
-      "ideas_confirmed": 0,
+      "ideas_confirmed": 1,
       "trades_executed": 0,
       "closed": 0,
       "open": 0,
@@ -46441,7 +46443,7 @@
    ],
    "combined": {
     "ideas_proposed": 1,
-    "ideas_confirmed": 0,
+    "ideas_confirmed": 1,
     "trades_executed": 0,
     "closed": 0,
     "open": 0,
@@ -46491,7 +46493,7 @@
    },
    "normal": {
     "ideas_proposed": 1,
-    "ideas_confirmed": 0,
+    "ideas_confirmed": 1,
     "trades_executed": 0,
     "closed": 0,
     "open": 0,
@@ -46518,7 +46520,7 @@
     "all": {
      "combined": {
       "ideas_proposed": 1,
-      "ideas_confirmed": 0,
+      "ideas_confirmed": 1,
       "trades_executed": 0,
       "closed": 0,
       "open": 0,
@@ -46568,7 +46570,7 @@
      },
      "normal": {
       "ideas_proposed": 1,
-      "ideas_confirmed": 0,
+      "ideas_confirmed": 1,
       "trades_executed": 0,
       "closed": 0,
       "open": 0,
@@ -46595,7 +46597,7 @@
     "bull": {
      "combined": {
       "ideas_proposed": 1,
-      "ideas_confirmed": 0,
+      "ideas_confirmed": 1,
       "trades_executed": 0,
       "closed": 0,
       "open": 0,
@@ -46645,7 +46647,7 @@
      },
      "normal": {
       "ideas_proposed": 1,
-      "ideas_confirmed": 0,
+      "ideas_confirmed": 1,
       "trades_executed": 0,
       "closed": 0,
       "open": 0,
@@ -49853,7 +49855,7 @@
     "research": {
      "combined": {
       "ideas_proposed": 1,
-      "ideas_confirmed": 0,
+      "ideas_confirmed": 1,
       "trades_executed": 0,
       "closed": 0,
       "open": 0,
@@ -49879,7 +49881,7 @@
      },
      "intraday": {
       "ideas_proposed": 1,
-      "ideas_confirmed": 0,
+      "ideas_confirmed": 1,
       "trades_executed": 0,
       "closed": 0,
       "open": 0,
@@ -49933,7 +49935,7 @@
       "all": {
        "combined": {
         "ideas_proposed": 1,
-        "ideas_confirmed": 0,
+        "ideas_confirmed": 1,
         "trades_executed": 0,
         "closed": 0,
         "open": 0,
@@ -49959,7 +49961,7 @@
        },
        "intraday": {
         "ideas_proposed": 1,
-        "ideas_confirmed": 0,
+        "ideas_confirmed": 1,
         "trades_executed": 0,
         "closed": 0,
         "open": 0,
@@ -50013,7 +50015,7 @@
       "bull": {
        "combined": {
         "ideas_proposed": 1,
-        "ideas_confirmed": 0,
+        "ideas_confirmed": 1,
         "trades_executed": 0,
         "closed": 0,
         "open": 0,
@@ -50039,7 +50041,7 @@
        },
        "intraday": {
         "ideas_proposed": 1,
-        "ideas_confirmed": 0,
+        "ideas_confirmed": 1,
         "trades_executed": 0,
         "closed": 0,
         "open": 0,
@@ -53814,7 +53816,7 @@
    ],
    "combined": {
     "ideas_proposed": 2,
-    "ideas_confirmed": 0,
+    "ideas_confirmed": 2,
     "trades_executed": 0,
     "closed": 0,
     "open": 0,
@@ -53864,7 +53866,7 @@
    },
    "normal": {
     "ideas_proposed": 2,
-    "ideas_confirmed": 0,
+    "ideas_confirmed": 2,
     "trades_executed": 0,
     "closed": 0,
     "open": 0,
@@ -53891,7 +53893,7 @@
     "all": {
      "combined": {
       "ideas_proposed": 2,
-      "ideas_confirmed": 0,
+      "ideas_confirmed": 2,
       "trades_executed": 0,
       "closed": 0,
       "open": 0,
@@ -53941,7 +53943,7 @@
      },
      "normal": {
       "ideas_proposed": 2,
-      "ideas_confirmed": 0,
+      "ideas_confirmed": 2,
       "trades_executed": 0,
       "closed": 0,
       "open": 0,
@@ -53968,7 +53970,7 @@
     "bull": {
      "combined": {
       "ideas_proposed": 2,
-      "ideas_confirmed": 0,
+      "ideas_confirmed": 2,
       "trades_executed": 0,
       "closed": 0,
       "open": 0,
@@ -54018,7 +54020,7 @@
      },
      "normal": {
       "ideas_proposed": 2,
-      "ideas_confirmed": 0,
+      "ideas_confirmed": 2,
       "trades_executed": 0,
       "closed": 0,
       "open": 0,
@@ -55752,7 +55754,7 @@
     "research": {
      "combined": {
       "ideas_proposed": 2,
-      "ideas_confirmed": 0,
+      "ideas_confirmed": 1,
       "trades_executed": 0,
       "closed": 0,
       "open": 0,
@@ -55778,7 +55780,7 @@
      },
      "intraday": {
       "ideas_proposed": 2,
-      "ideas_confirmed": 0,
+      "ideas_confirmed": 1,
       "trades_executed": 0,
       "closed": 0,
       "open": 0,
@@ -55832,7 +55834,7 @@
       "all": {
        "combined": {
         "ideas_proposed": 2,
-        "ideas_confirmed": 0,
+        "ideas_confirmed": 1,
         "trades_executed": 0,
         "closed": 0,
         "open": 0,
@@ -55858,7 +55860,7 @@
        },
        "intraday": {
         "ideas_proposed": 2,
-        "ideas_confirmed": 0,
+        "ideas_confirmed": 1,
         "trades_executed": 0,
         "closed": 0,
         "open": 0,
@@ -55912,7 +55914,7 @@
       "bull": {
        "combined": {
         "ideas_proposed": 2,
-        "ideas_confirmed": 0,
+        "ideas_confirmed": 1,
         "trades_executed": 0,
         "closed": 0,
         "open": 0,
@@ -55938,7 +55940,7 @@
        },
        "intraday": {
         "ideas_proposed": 2,
-        "ideas_confirmed": 0,
+        "ideas_confirmed": 1,
         "trades_executed": 0,
         "closed": 0,
         "open": 0,
@@ -64135,7 +64137,7 @@
    ],
    "combined": {
     "ideas_proposed": 3,
-    "ideas_confirmed": 0,
+    "ideas_confirmed": 2,
     "trades_executed": 0,
     "closed": 0,
     "open": 0,
@@ -64185,7 +64187,7 @@
    },
    "normal": {
     "ideas_proposed": 3,
-    "ideas_confirmed": 0,
+    "ideas_confirmed": 2,
     "trades_executed": 0,
     "closed": 0,
     "open": 0,
@@ -64212,7 +64214,7 @@
     "all": {
      "combined": {
       "ideas_proposed": 3,
-      "ideas_confirmed": 0,
+      "ideas_confirmed": 2,
       "trades_executed": 0,
       "closed": 0,
       "open": 0,
@@ -64262,7 +64264,7 @@
      },
      "normal": {
       "ideas_proposed": 3,
-      "ideas_confirmed": 0,
+      "ideas_confirmed": 2,
       "trades_executed": 0,
       "closed": 0,
       "open": 0,
@@ -64289,7 +64291,7 @@
     "bull": {
      "combined": {
       "ideas_proposed": 3,
-      "ideas_confirmed": 0,
+      "ideas_confirmed": 2,
       "trades_executed": 0,
       "closed": 0,
       "open": 0,
@@ -64339,7 +64341,7 @@
      },
      "normal": {
       "ideas_proposed": 3,
-      "ideas_confirmed": 0,
+      "ideas_confirmed": 2,
       "trades_executed": 0,
       "closed": 0,
       "open": 0,
@@ -65606,7 +65608,7 @@
    "regime_fit": null,
    "combined": {
     "ideas_proposed": 3,
-    "ideas_confirmed": 0,
+    "ideas_confirmed": 2,
     "trades_executed": 0,
     "closed": 0,
     "open": 0,
@@ -65656,7 +65658,7 @@
    },
    "normal": {
     "ideas_proposed": 3,
-    "ideas_confirmed": 0,
+    "ideas_confirmed": 2,
     "trades_executed": 0,
     "closed": 0,
     "open": 0,
@@ -65683,7 +65685,7 @@
     "all": {
      "combined": {
       "ideas_proposed": 3,
-      "ideas_confirmed": 0,
+      "ideas_confirmed": 2,
       "trades_executed": 0,
       "closed": 0,
       "open": 0,
@@ -65733,7 +65735,7 @@
      },
      "normal": {
       "ideas_proposed": 3,
-      "ideas_confirmed": 0,
+      "ideas_confirmed": 2,
       "trades_executed": 0,
       "closed": 0,
       "open": 0,
@@ -65760,7 +65762,7 @@
     "bull": {
      "combined": {
       "ideas_proposed": 3,
-      "ideas_confirmed": 0,
+      "ideas_confirmed": 2,
       "trades_executed": 0,
       "closed": 0,
       "open": 0,
@@ -65810,7 +65812,7 @@
      },
      "normal": {
       "ideas_proposed": 3,
-      "ideas_confirmed": 0,
+      "ideas_confirmed": 2,
       "trades_executed": 0,
       "closed": 0,
       "open": 0,
@@ -67077,7 +67079,7 @@
    "regime_fit": null,
    "combined": {
     "ideas_proposed": 3,
-    "ideas_confirmed": 0,
+    "ideas_confirmed": 2,
     "trades_executed": 0,
     "closed": 0,
     "open": 0,
@@ -67127,7 +67129,7 @@
    },
    "normal": {
     "ideas_proposed": 3,
-    "ideas_confirmed": 0,
+    "ideas_confirmed": 2,
     "trades_executed": 0,
     "closed": 0,
     "open": 0,
@@ -67154,7 +67156,7 @@
     "all": {
      "combined": {
       "ideas_proposed": 3,
-      "ideas_confirmed": 0,
+      "ideas_confirmed": 2,
       "trades_executed": 0,
       "closed": 0,
       "open": 0,
@@ -67204,7 +67206,7 @@
      },
      "normal": {
       "ideas_proposed": 3,
-      "ideas_confirmed": 0,
+      "ideas_confirmed": 2,
       "trades_executed": 0,
       "closed": 0,
       "open": 0,
@@ -67231,7 +67233,7 @@
     "bull": {
      "combined": {
       "ideas_proposed": 3,
-      "ideas_confirmed": 0,
+      "ideas_confirmed": 2,
       "trades_executed": 0,
       "closed": 0,
       "open": 0,
@@ -67281,7 +67283,7 @@
      },
      "normal": {
       "ideas_proposed": 3,
-      "ideas_confirmed": 0,
+      "ideas_confirmed": 2,
       "trades_executed": 0,
       "closed": 0,
       "open": 0,
@@ -88171,7 +88173,7 @@
     "research": {
      "combined": {
       "ideas_proposed": 7,
-      "ideas_confirmed": 0,
+      "ideas_confirmed": 1,
       "trades_executed": 0,
       "closed": 0,
       "open": 0,
@@ -88197,7 +88199,7 @@
      },
      "intraday": {
       "ideas_proposed": 7,
-      "ideas_confirmed": 0,
+      "ideas_confirmed": 1,
       "trades_executed": 0,
       "closed": 0,
       "open": 0,
@@ -88251,7 +88253,7 @@
       "all": {
        "combined": {
         "ideas_proposed": 7,
-        "ideas_confirmed": 0,
+        "ideas_confirmed": 1,
         "trades_executed": 0,
         "closed": 0,
         "open": 0,
@@ -88277,7 +88279,7 @@
        },
        "intraday": {
         "ideas_proposed": 7,
-        "ideas_confirmed": 0,
+        "ideas_confirmed": 1,
         "trades_executed": 0,
         "closed": 0,
         "open": 0,
@@ -88331,7 +88333,7 @@
       "bull": {
        "combined": {
         "ideas_proposed": 7,
-        "ideas_confirmed": 0,
+        "ideas_confirmed": 1,
         "trades_executed": 0,
         "closed": 0,
         "open": 0,
@@ -88357,7 +88359,7 @@
        },
        "intraday": {
         "ideas_proposed": 7,
-        "ideas_confirmed": 0,
+        "ideas_confirmed": 1,
         "trades_executed": 0,
         "closed": 0,
         "open": 0,
@@ -89644,7 +89646,7 @@
     "research": {
      "combined": {
       "ideas_proposed": 7,
-      "ideas_confirmed": 0,
+      "ideas_confirmed": 2,
       "trades_executed": 0,
       "closed": 0,
       "open": 0,
@@ -89670,7 +89672,7 @@
      },
      "intraday": {
       "ideas_proposed": 7,
-      "ideas_confirmed": 0,
+      "ideas_confirmed": 2,
       "trades_executed": 0,
       "closed": 0,
       "open": 0,
@@ -89724,7 +89726,7 @@
       "all": {
        "combined": {
         "ideas_proposed": 7,
-        "ideas_confirmed": 0,
+        "ideas_confirmed": 2,
         "trades_executed": 0,
         "closed": 0,
         "open": 0,
@@ -89750,7 +89752,7 @@
        },
        "intraday": {
         "ideas_proposed": 7,
-        "ideas_confirmed": 0,
+        "ideas_confirmed": 2,
         "trades_executed": 0,
         "closed": 0,
         "open": 0,
@@ -89804,7 +89806,7 @@
       "bull": {
        "combined": {
         "ideas_proposed": 7,
-        "ideas_confirmed": 0,
+        "ideas_confirmed": 2,
         "trades_executed": 0,
         "closed": 0,
         "open": 0,
@@ -89830,7 +89832,7 @@
        },
        "intraday": {
         "ideas_proposed": 7,
-        "ideas_confirmed": 0,
+        "ideas_confirmed": 2,
         "trades_executed": 0,
         "closed": 0,
         "open": 0,
@@ -91118,7 +91120,7 @@
     "research": {
      "combined": {
       "ideas_proposed": 1,
-      "ideas_confirmed": 0,
+      "ideas_confirmed": 1,
       "trades_executed": 0,
       "closed": 0,
       "open": 0,
@@ -91144,7 +91146,7 @@
      },
      "intraday": {
       "ideas_proposed": 1,
-      "ideas_confirmed": 0,
+      "ideas_confirmed": 1,
       "trades_executed": 0,
       "closed": 0,
       "open": 0,
@@ -91198,7 +91200,7 @@
       "all": {
        "combined": {
         "ideas_proposed": 1,
-        "ideas_confirmed": 0,
+        "ideas_confirmed": 1,
         "trades_executed": 0,
         "closed": 0,
         "open": 0,
@@ -91224,7 +91226,7 @@
        },
        "intraday": {
         "ideas_proposed": 1,
-        "ideas_confirmed": 0,
+        "ideas_confirmed": 1,
         "trades_executed": 0,
         "closed": 0,
         "open": 0,
@@ -91278,7 +91280,7 @@
       "bull": {
        "combined": {
         "ideas_proposed": 1,
-        "ideas_confirmed": 0,
+        "ideas_confirmed": 1,
         "trades_executed": 0,
         "closed": 0,
         "open": 0,
@@ -91304,7 +91306,7 @@
        },
        "intraday": {
         "ideas_proposed": 1,
-        "ideas_confirmed": 0,
+        "ideas_confirmed": 1,
         "trades_executed": 0,
         "closed": 0,
         "open": 0,
@@ -92592,7 +92594,7 @@
     "research": {
      "combined": {
       "ideas_proposed": 5,
-      "ideas_confirmed": 0,
+      "ideas_confirmed": 1,
       "trades_executed": 0,
       "closed": 0,
       "open": 0,
@@ -92618,7 +92620,7 @@
      },
      "intraday": {
       "ideas_proposed": 5,
-      "ideas_confirmed": 0,
+      "ideas_confirmed": 1,
       "trades_executed": 0,
       "closed": 0,
       "open": 0,
@@ -92672,7 +92674,7 @@
       "all": {
        "combined": {
         "ideas_proposed": 5,
-        "ideas_confirmed": 0,
+        "ideas_confirmed": 1,
         "trades_executed": 0,
         "closed": 0,
         "open": 0,
@@ -92698,7 +92700,7 @@
        },
        "intraday": {
         "ideas_proposed": 5,
-        "ideas_confirmed": 0,
+        "ideas_confirmed": 1,
         "trades_executed": 0,
         "closed": 0,
         "open": 0,
@@ -92752,7 +92754,7 @@
       "bull": {
        "combined": {
         "ideas_proposed": 5,
-        "ideas_confirmed": 0,
+        "ideas_confirmed": 1,
         "trades_executed": 0,
         "closed": 0,
         "open": 0,
@@ -92778,7 +92780,7 @@
        },
        "intraday": {
         "ideas_proposed": 5,
-        "ideas_confirmed": 0,
+        "ideas_confirmed": 1,
         "trades_executed": 0,
         "closed": 0,
         "open": 0,
@@ -130447,7 +130449,7 @@
    ],
    "combined": {
     "ideas_proposed": 3,
-    "ideas_confirmed": 0,
+    "ideas_confirmed": 2,
     "trades_executed": 0,
     "closed": 0,
     "open": 0,
@@ -130497,7 +130499,7 @@
    },
    "normal": {
     "ideas_proposed": 3,
-    "ideas_confirmed": 0,
+    "ideas_confirmed": 2,
     "trades_executed": 0,
     "closed": 0,
     "open": 0,
@@ -130524,7 +130526,7 @@
     "all": {
      "combined": {
       "ideas_proposed": 3,
-      "ideas_confirmed": 0,
+      "ideas_confirmed": 2,
       "trades_executed": 0,
       "closed": 0,
       "open": 0,
@@ -130574,7 +130576,7 @@
      },
      "normal": {
       "ideas_proposed": 3,
-      "ideas_confirmed": 0,
+      "ideas_confirmed": 2,
       "trades_executed": 0,
       "closed": 0,
       "open": 0,
@@ -130601,7 +130603,7 @@
     "bull": {
      "combined": {
       "ideas_proposed": 3,
-      "ideas_confirmed": 0,
+      "ideas_confirmed": 2,
       "trades_executed": 0,
       "closed": 0,
       "open": 0,
@@ -130651,7 +130653,7 @@
      },
      "normal": {
       "ideas_proposed": 3,
-      "ideas_confirmed": 0,
+      "ideas_confirmed": 2,
       "trades_executed": 0,
       "closed": 0,
       "open": 0,

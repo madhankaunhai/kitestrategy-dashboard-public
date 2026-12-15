@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T03:31:15+05:30",
+ "generated_at": "2026-12-16T03:40:06+05:30",
  "basis": "BOOK tier (account) only, research tier separately under each day's `research` (executed/closed/wins/total_r, no P&L); cumulative; executed by entry date, closed/wins/net_pnl by exit date",
  "days": []
 }
