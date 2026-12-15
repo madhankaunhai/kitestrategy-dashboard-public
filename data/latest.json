@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-15T22:13:01.820Z",
+  "generated_at": "2026-12-15T22:23:02.284Z",
   "data_date": "2026-12-16",
   "available_dates": [
    "2026-12-07",
@@ -24,7 +24,11 @@
    "08-preopen-refresh",
    "12-news-check"
   ],
-  "live_marks": null
+  "live_marks": {
+   "date": "2026-12-16",
+   "asof_ist": "03:50",
+   "n": 0
+  }
  },
  "brief": {
   "date": "2026-12-16",
