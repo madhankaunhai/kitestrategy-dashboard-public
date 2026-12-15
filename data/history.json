@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-15T18:41:27.517Z",
+ "generated_at": "2026-12-15T18:51:38.290Z",
  "days": [
   {
    "date": "2026-12-07",
-   "stage": "midday-confirmed",
+   "stage": "main",
    "headline": "BEAR (-29). 5 paper ideas.",
    "call": "bear",
    "score": -32.9,
@@ -44,10 +44,8 @@
     }
    },
    "ideas": {
-    "total": 5,
-    "by_status": {
-     "confirmed": 5
-    },
+    "total": 0,
+    "by_status": {},
     "research": 0
    }
   },
@@ -104,11 +102,8 @@
     }
    },
    "ideas": {
-    "total": 3,
-    "by_status": {
-     "cancelled": 1,
-     "confirmed": 2
-    },
+    "total": 0,
+    "by_status": {},
     "research": 0
    }
   },
@@ -165,12 +160,9 @@
     }
    },
    "ideas": {
-    "total": 3,
-    "by_status": {
-     "confirmed": 1,
-     "cancelled": 2
-    },
-    "research": 17
+    "total": 0,
+    "by_status": {},
+    "research": 0
    }
   },
   {
@@ -226,13 +218,9 @@
     }
    },
    "ideas": {
-    "total": 8,
-    "by_status": {
-     "cancelled": 3,
-     "adjusted": 3,
-     "confirmed": 2
-    },
-    "research": 19
+    "total": 0,
+    "by_status": {},
+    "research": 0
    }
   },
   {
@@ -288,11 +276,9 @@
     }
    },
    "ideas": {
-    "total": 4,
-    "by_status": {
-     "cancelled": 4
-    },
-    "research": 18
+    "total": 0,
+    "by_status": {},
+    "research": 0
    }
   },
   {
@@ -348,39 +334,14 @@
     }
    },
    "ideas": {
-    "total": 4,
-    "by_status": {
-     "adjusted": 1,
-     "confirmed": 3
-    },
-    "research": 13
+    "total": 0,
+    "by_status": {},
+    "research": 0
    }
   }
  ],
  "ledgers": {
-  "intraday": [
-   {
-    "date": "2026-12-07",
-    "equity": 198.9
-   },
-   {
-    "date": "2026-12-15",
-    "equity": 1143.36
-   }
-  ],
-  "normal": [
-   {
-    "date": "2026-12-11",
-    "equity": 980.82
-   },
-   {
-    "date": "2026-12-14",
-    "equity": 2030.21
-   },
-   {
-    "date": "2026-12-15",
-    "equity": 1345.15
-   }
-  ]
+  "intraday": [],
+  "normal": []
  }
 }
