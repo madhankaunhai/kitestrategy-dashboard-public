@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-15T22:23:02.284Z",
+  "generated_at": "2026-12-15T22:33:02.496Z",
   "data_date": "2026-12-16",
   "available_dates": [
    "2026-12-07",
@@ -26,7 +26,7 @@
   ],
   "live_marks": {
    "date": "2026-12-16",
-   "asof_ist": "03:50",
+   "asof_ist": "04:00",
    "n": 0
   }
  },
