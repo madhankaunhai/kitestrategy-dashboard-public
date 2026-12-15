@@ -1,0 +1,84 @@
+[
+  {
+    "date": "2026-12-07",
+    "H_equity": 500000.0,
+    "R_equity": 500000.0,
+    "intraday_equity": 500198.9
+  },
+  {
+    "date": "2026-12-08",
+    "H_equity": 500498.56,
+    "R_equity": 500498.56,
+    "intraday_equity": 500198.9
+  },
+  {
+    "date": "2026-12-09",
+    "H_equity": 500998.56,
+    "R_equity": 500998.56,
+    "intraday_equity": 500198.9,
+    "main_H_equity": 100107.4,
+    "main_R_equity": 100107.4,
+    "main_intraday_equity": 100000.0,
+    "main_wallet_equity": 100107.4,
+    "shadow_H_equity": 50053.7,
+    "shadow_R_equity": 50053.7,
+    "shadow_intraday_equity": 50000.0,
+    "shadow_wallet_equity": 50053.7
+  },
+  {
+    "date": "2026-12-10",
+    "H_equity": 500012.56,
+    "R_equity": 500012.56,
+    "intraday_equity": 500198.9,
+    "main_H_equity": 100062.55,
+    "main_R_equity": 100062.55,
+    "main_intraday_equity": 100000.0,
+    "main_wallet_equity": 100062.55,
+    "shadow_H_equity": 50030.25,
+    "shadow_R_equity": 50030.25,
+    "shadow_intraday_equity": 50000.0,
+    "shadow_wallet_equity": 50030.25
+  },
+  {
+    "date": "2026-12-11",
+    "H_equity": 500454.56,
+    "R_equity": 500454.56,
+    "intraday_equity": 500198.9,
+    "main_H_equity": 101271.67,
+    "main_R_equity": 101271.67,
+    "main_intraday_equity": 100000.0,
+    "main_wallet_equity": 101271.67,
+    "shadow_H_equity": 50635.97,
+    "shadow_R_equity": 50635.97,
+    "shadow_intraday_equity": 50000.0,
+    "shadow_wallet_equity": 50635.97
+  },
+  {
+    "date": "2026-12-15",
+    "H_equity": 500220.56,
+    "R_equity": 500220.56,
+    "intraday_equity": 500198.9,
+    "main_H_equity": 101375.61,
+    "main_R_equity": 100979.77,
+    "main_intraday_equity": 100944.46,
+    "main_wallet_equity": 102320.07,
+    "shadow_H_equity": 50689.85,
+    "shadow_R_equity": 50491.93,
+    "shadow_intraday_equity": 50465.52,
+    "shadow_wallet_equity": 51155.37
+  },
+  {
+    "date": "2026-12-16",
+    "H_equity": 500220.56,
+    "R_equity": 500220.56,
+    "intraday_equity": 500198.9,
+    "main_H_equity": 101375.61,
+    "main_R_equity": 100979.77,
+    "main_intraday_equity": 100944.46,
+    "main_wallet_equity": 102320.07,
+    "shadow_H_equity": 50689.85,
+    "shadow_R_equity": 50491.93,
+    "shadow_intraday_equity": 50465.52,
+    "shadow_wallet_equity": 51155.37
+  }
+]

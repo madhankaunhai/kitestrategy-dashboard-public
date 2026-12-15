@@ -1,0 +1,386 @@
+{
+ "generated_at": "2026-12-15T18:41:27.517Z",
+ "days": [
+  {
+   "date": "2026-12-07",
+   "stage": "midday-confirmed",
+   "headline": "BEAR (-29). 5 paper ideas.",
+   "call": "bear",
+   "score": -32.9,
+   "jobs": {
+    "01-sentiment": {
+     "status": "partial",
+     "as_of": "US close 2026-12-04; Kite index snapshot 2026-12-07T12:58:14+05:30; generated 2026-12-07T12:58:14+05:30"
+    },
+    "02-trend-indicators": {
+     "status": "ok",
+     "as_of": "2026-12-04"
+    },
+    "03-yesterday-review": {
+     "status": "ok",
+     "as_of": "2026-12-04"
+    },
+    "04-futures-calls": {
+     "status": "ok",
+     "as_of": "2026-12-07 intraday snapshot 2026-12-07T12:59:18+05:30 (partial session vs previous close)"
+    },
+    "05-puts-oi": {
+     "status": "partial",
+     "as_of": "2026-12-07T13:00:00+05:30"
+    },
+    "06-top-mutual-funds": {
+     "status": "partial",
+     "as_of": "2026-12-04"
+    },
+    "07-trade-ideas": {
+     "status": "ok",
+     "as_of": "sentiment: US close 2026-12-04; NSE snapshot 07-Dec-2026 12:02 (market Open); generated 2026-12-07T12:03:34+05:30; prices: last Yahoo daily bar per symbol (see ref_price_date)"
+    },
+    "08-preopen-refresh": null,
+    "12-news-check": null,
+    "00-universe": {
+     "status": "ok",
+     "as_of": "2026-12-07T13:01:40+05:30"
+    }
+   },
+   "ideas": {
+    "total": 5,
+    "by_status": {
+     "confirmed": 5
+    },
+    "research": 0
+   }
+  },
+  {
+   "date": "2026-12-08",
+   "stage": "refresh",
+   "headline": "NEUTRAL (-14). 3 paper ideas. | Pre-open: Nifty -0.14% gap, 2 confirmed, 0 adjusted, 1 cancelled",
+   "call": "neutral",
+   "score": -13.6,
+   "jobs": {
+    "01-sentiment": {
+     "status": "partial",
+     "as_of": "US close 2026-12-07; Kite index snapshot 2026-12-08T08:51:23+05:30; generated 2026-12-08T08:51:23+05:30"
+    },
+    "02-trend-indicators": {
+     "status": "ok",
+     "as_of": "2026-12-07"
+    },
+    "03-yesterday-review": {
+     "status": "ok",
+     "as_of": "2026-12-07"
+    },
+    "04-futures-calls": {
+     "status": "ok",
+     "as_of": "2026-12-07"
+    },
+    "05-puts-oi": {
+     "status": "partial",
+     "as_of": "2026-12-08T08:52:50+05:30"
+    },
+    "06-top-mutual-funds": {
+     "status": "partial",
+     "as_of": "2026-12-07"
+    },
+    "07-trade-ideas": {
+     "status": "ok",
+     "as_of": "sentiment: US close 2026-12-07; Kite index snapshot 2026-12-08T08:51:23+05:30; generated 2026-12-08T08:51:23+05:30; prices: last Yahoo daily bar per symbol (see ref_price_date)"
+    },
+    "08-preopen-refresh": {
+     "status": "ok",
+     "as_of": "Kite quotes (mode quote) at 2026-12-08T09:15:28+05:30 IST, phase live: after 09:15 IST: Kite last_price is the LIVE price, not the indicative open. Previous close = Kite ohlc.close."
+    },
+    "12-news-check": {
+     "status": "ok",
+     "as_of": "Screener announcements read 2026-12-08T23:21:50+05:30 IST, last 14 days"
+    },
+    "00-universe": {
+     "status": "partial",
+     "as_of": "2026-12-08T08:45:16+05:30"
+    },
+    "11-midday-recheck": {
+     "status": "ok",
+     "as_of": "2026-12-08T13:30+05:30"
+    }
+   },
+   "ideas": {
+    "total": 3,
+    "by_status": {
+     "cancelled": 1,
+     "confirmed": 2
+    },
+    "research": 0
+   }
+  },
+  {
+   "date": "2026-12-09",
+   "stage": "refresh",
+   "headline": "NEUTRAL (+10). 3 paper ideas. | Pre-open: Nifty +0.01% gap, 6 confirmed, 3 adjusted, 11 cancelled",
+   "call": "neutral",
+   "score": 10.1,
+   "jobs": {
+    "01-sentiment": {
+     "status": "partial",
+     "as_of": "US close 2026-12-08; Kite index snapshot 2026-12-09T08:40:15+05:30; generated 2026-12-09T08:40:15+05:30"
+    },
+    "02-trend-indicators": {
+     "status": "ok",
+     "as_of": "2026-12-08"
+    },
+    "03-yesterday-review": {
+     "status": "ok",
+     "as_of": "2026-12-08"
+    },
+    "04-futures-calls": {
+     "status": "ok",
+     "as_of": "2026-12-08"
+    },
+    "05-puts-oi": {
+     "status": "partial",
+     "as_of": "2026-12-09T08:42:17+05:30"
+    },
+    "06-top-mutual-funds": {
+     "status": "partial",
+     "as_of": "2026-12-08"
+    },
+    "07-trade-ideas": {
+     "status": "ok",
+     "as_of": "sentiment: US close 2026-12-08; Kite index snapshot 2026-12-09T08:40:15+05:30; generated 2026-12-09T08:40:15+05:30; prices: last Yahoo daily bar per symbol (see ref_price_date)"
+    },
+    "08-preopen-refresh": {
+     "status": "ok",
+     "as_of": "Kite quotes (mode quote) at 2026-12-09T09:10:13+05:30 IST, phase pre_open: before 09:15 IST: Kite last_price may be the indicative (pre-open) price. Previous close = Kite ohlc.close."
+    },
+    "12-news-check": {
+     "status": "ok",
+     "as_of": "Screener announcements read 2026-12-09T09:02:30+05:30 IST, last 14 days"
+    },
+    "00-universe": {
+     "status": "ok",
+     "as_of": "2026-12-09T08:32:55+05:30"
+    },
+    "11-midday-recheck": {
+     "status": "ok",
+     "as_of": "2026-12-09T13:30+05:30"
+    }
+   },
+   "ideas": {
+    "total": 3,
+    "by_status": {
+     "confirmed": 1,
+     "cancelled": 2
+    },
+    "research": 17
+   }
+  },
+  {
+   "date": "2026-12-10",
+   "stage": "refresh",
+   "headline": "BULL (+22). 8 paper ideas. | Pre-open: Nifty -0.28% gap, 6 confirmed, 10 adjusted, 11 cancelled",
+   "call": "bull",
+   "score": 21.7,
+   "jobs": {
+    "01-sentiment": {
+     "status": "partial",
+     "as_of": "US close 2026-12-09; Kite index snapshot 2026-12-10T08:52:17+05:30; generated 2026-12-10T08:52:17+05:30"
+    },
+    "02-trend-indicators": {
+     "status": "ok",
+     "as_of": "2026-12-09"
+    },
+    "03-yesterday-review": {
+     "status": "ok",
+     "as_of": "2026-12-09"
+    },
+    "04-futures-calls": {
+     "status": "ok",
+     "as_of": "2026-12-09"
+    },
+    "05-puts-oi": {
+     "status": "partial",
+     "as_of": "2026-12-10T08:54:15+05:30"
+    },
+    "06-top-mutual-funds": {
+     "status": "partial",
+     "as_of": "2026-12-09"
+    },
+    "07-trade-ideas": {
+     "status": "ok",
+     "as_of": "sentiment: US close 2026-12-09; Kite index snapshot 2026-12-10T08:52:17+05:30; generated 2026-12-10T08:52:17+05:30; prices: last Yahoo daily bar per symbol (see ref_price_date)"
+    },
+    "08-preopen-refresh": {
+     "status": "ok",
+     "as_of": "Kite quotes (mode quote) at 2026-12-10T09:10:07+05:30 IST, phase pre_open: before 09:15 IST: Kite last_price may be the indicative (pre-open) price. Previous close = Kite ohlc.close."
+    },
+    "12-news-check": {
+     "status": "ok",
+     "as_of": "Screener announcements read 2026-12-10T09:01:40+05:30 IST, last 14 days"
+    },
+    "00-universe": {
+     "status": "ok",
+     "as_of": "2026-12-10T08:46:05+05:30"
+    },
+    "11-midday-recheck": {
+     "status": "ok",
+     "as_of": "2026-12-10T13:30+05:30"
+    }
+   },
+   "ideas": {
+    "total": 8,
+    "by_status": {
+     "cancelled": 3,
+     "adjusted": 3,
+     "confirmed": 2
+    },
+    "research": 19
+   }
+  },
+  {
+   "date": "2026-12-11",
+   "stage": "refresh",
+   "headline": "BEAR (-40). 4 paper ideas. | Pre-open: Nifty -0.50% gap, 1 confirmed, 0 adjusted, 21 cancelled",
+   "call": "bear",
+   "score": -40.3,
+   "jobs": {
+    "01-sentiment": {
+     "status": "partial",
+     "as_of": "US close 2026-12-10; Kite index snapshot 2026-12-11T08:44:33+05:30; generated 2026-12-11T08:44:33+05:30"
+    },
+    "02-trend-indicators": {
+     "status": "ok",
+     "as_of": "2026-12-10"
+    },
+    "03-yesterday-review": {
+     "status": "ok",
+     "as_of": "2026-12-10"
+    },
+    "04-futures-calls": {
+     "status": "ok",
+     "as_of": "2026-12-10"
+    },
+    "05-puts-oi": {
+     "status": "partial",
+     "as_of": "2026-12-11T08:46:19+05:30"
+    },
+    "06-top-mutual-funds": {
+     "status": "partial",
+     "as_of": "2026-12-10"
+    },
+    "07-trade-ideas": {
+     "status": "ok",
+     "as_of": "sentiment: US close 2026-12-10; Kite index snapshot 2026-12-11T08:44:33+05:30; generated 2026-12-11T08:44:33+05:30; prices: last Yahoo daily bar per symbol (see ref_price_date)"
+    },
+    "08-preopen-refresh": {
+     "status": "ok",
+     "as_of": "Kite quotes (mode quote) at 2026-12-11T09:10:11+05:30 IST, phase pre_open: before 09:15 IST: Kite last_price may be the indicative (pre-open) price. Previous close = Kite ohlc.close."
+    },
+    "12-news-check": {
+     "status": "ok",
+     "as_of": "Screener announcements read 2026-12-11T08:53:11+05:30 IST, last 14 days"
+    },
+    "00-universe": {
+     "status": "partial",
+     "as_of": "2026-12-11T08:38:04+05:30"
+    },
+    "11-midday-recheck": {
+     "status": "ok",
+     "as_of": "2026-12-11T13:30+05:30"
+    }
+   },
+   "ideas": {
+    "total": 4,
+    "by_status": {
+     "cancelled": 4
+    },
+    "research": 18
+   }
+  },
+  {
+   "date": "2026-12-15",
+   "stage": "refresh",
+   "headline": "BEAR (-26). 4 paper ideas. | Pre-open: Nifty +0.33% gap, 9 confirmed, 8 adjusted, 0 cancelled",
+   "call": "bear",
+   "score": -26.2,
+   "jobs": {
+    "01-sentiment": {
+     "status": "partial",
+     "as_of": "US close 2026-12-14; Kite index snapshot 2026-12-15T09:25:56+05:30; generated 2026-12-15T09:25:56+05:30"
+    },
+    "02-trend-indicators": {
+     "status": "ok",
+     "as_of": "2026-12-14"
+    },
+    "03-yesterday-review": {
+     "status": "ok",
+     "as_of": "2026-12-14"
+    },
+    "04-futures-calls": {
+     "status": "ok",
+     "as_of": "2026-12-15 intraday snapshot 2026-12-15T09:27:14+05:30 (partial session vs previous close)"
+    },
+    "05-puts-oi": {
+     "status": "partial",
+     "as_of": "2026-12-15T09:27:31+05:30"
+    },
+    "06-top-mutual-funds": {
+     "status": "partial",
+     "as_of": "2026-12-14"
+    },
+    "07-trade-ideas": {
+     "status": "ok",
+     "as_of": "sentiment: US close 2026-12-14; Kite index snapshot 2026-12-15T09:25:56+05:30; generated 2026-12-15T09:25:56+05:30; prices: last Yahoo daily bar per symbol (see ref_price_date)"
+    },
+    "08-preopen-refresh": {
+     "status": "ok",
+     "as_of": "Kite quotes (mode quote) at 2026-12-15T09:34:31+05:30 IST, phase live: after 09:15 IST: Kite last_price is the LIVE price, not the indicative open. Previous close = Kite ohlc.close."
+    },
+    "12-news-check": {
+     "status": "ok",
+     "as_of": "Screener announcements read 2026-12-15T09:33:09+05:30 IST, last 14 days"
+    },
+    "00-universe": {
+     "status": "failed",
+     "as_of": null
+    },
+    "11-midday-recheck": {
+     "status": "ok",
+     "as_of": "2026-12-15T13:30+05:30"
+    }
+   },
+   "ideas": {
+    "total": 4,
+    "by_status": {
+     "adjusted": 1,
+     "confirmed": 3
+    },
+    "research": 13
+   }
+  }
+ ],
+ "ledgers": {
+  "intraday": [
+   {
+    "date": "2026-12-07",
+    "equity": 198.9
+   },
+   {
+    "date": "2026-12-15",
+    "equity": 1143.36
+   }
+  ],
+  "normal": [
+   {
+    "date": "2026-12-11",
+    "equity": 980.82
+   },
+   {
+    "date": "2026-12-14",
+    "equity": 2030.21
+   },
+   {
+    "date": "2026-12-15",
+    "equity": 1345.15
+   }
+  ]
+ }
+}
